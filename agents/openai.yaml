@@ -1,0 +1,4 @@
+interface:
+  display_name: "NotebookLM Teacher Workflow"
+  short_description: "Query a fixed NotebookLM notebook before coding or analysis"
+  default_prompt: "Use $notebooklm-teacher-workflow to query a fixed NotebookLM notebook, preserve citations, and use the answer to drive local coding or analysis."
